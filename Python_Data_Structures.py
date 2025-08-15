@@ -12,9 +12,12 @@ my_list.insert(1, 15)
 
 #Extending the list
 my_list.extend([50, 60, 70])
+print("Before popping:", my_list)  # [10, 15, 20, 30, 40, 50, 60, 70]
 
 # Removing the last element from the list
 my_list.pop()
+#Displaying the elements in the list after popping
+print("\n After popping, the List has values: ", my_list)
 
 #sorting the list in an ascending order
 my_list.sort()
@@ -23,5 +26,4 @@ my_list.sort()
 index_of_30 = my_list.index(30)
 print("\n Index of 30 is: ", index_of_30)
 
-#Displaying the elements in the list
-print("\n The List has values: ", my_list)
+
